@@ -7,3 +7,5 @@
 /.vs
 /bin
 /packages/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1
+/setup-pnpm/node_modules/bin/store/v11/links/@
+/node_modules/pnpm
