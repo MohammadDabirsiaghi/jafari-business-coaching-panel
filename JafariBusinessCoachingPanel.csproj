@@ -67,6 +67,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="assets\participant-form.js" />
+    <Content Include="assets\staticassets.js" />
+    <Content Include="assets\layout.js" />
     <Content Include="cdn-cgi\speculation.html" />
     <Content Include="core\dist\error-tracking\chunk-ids.mjs" />
     <Content Include="core\dist\error-tracking\coercers\dom-exception-coercer.mjs" />
@@ -141,6 +144,8 @@
     <Content Include="eat\static\logs.js" />
     <Content Include="eat\static\surveys.js" />
     <Content Include="favicon.ico" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-font-face.css" />
+    <Content Include="members.html" />
     <Content Include="Index1.html" />
     <Content Include="js\demo.js" />
     <Content Include="js\src\autosize.js" />
@@ -211,6 +216,7 @@
     <Content Include="node_modules\pnpm\%40popperjs+core%402.11.8\node_modules\%40popperjs\core\lib\utils\userAgent.js" />
     <Content Include="node_modules\pnpm\%40popperjs+core%402.11.8\node_modules\%40popperjs\core\lib\utils\within.js" />
     <Content Include="node_modules\pnpm\bootstrap%405.3.7_%40popperjs+core%402.11.8\node_modules\bootstrap\dist\js\bootstrap.esm.js" />
+    <Content Include="Participant\create.html" />
     <Content Include="preview\css\demo.css" />
     <Content Include="preview\css\demo.min.css" />
     <Content Include="preview\css\dist\preview\css\demo.css" />
@@ -314,6 +320,16 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="fonts\vazirmatn\Vazirmatn-Black.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-Bold.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-ExtraBold.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-ExtraLight.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-Light.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-Medium.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-Regular.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-SemiBold.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn-Thin.woff2" />
+    <Content Include="fonts\vazirmatn\Vazirmatn[wght].woff2" />
     <None Include="packages.config" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
@@ -416,6 +432,9 @@
   </ItemGroup>
   <ItemGroup>
     <Service Include="{4A0DDDB5-7A95-4FBF-97CC-616D07737A77}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="assets\layout\" />
   </ItemGroup>
   <PropertyGroup>
     <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
